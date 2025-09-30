@@ -1,0 +1,66 @@
+{
+  "term": "Spring",
+  "year": "2004",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Fine Arts",
+      "Game Design"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Creative Writing"
+    ],
+    [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Fiction"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Criticism"
+    ]
+  ],
+  "legacy_uid": "e0798b6c-3534-8f95-115a-0baef6866556",
+  "instructors": {
+    "content": [
+      "930d9ee4-d5f8-02bf-619f-821d0ac7fe0f"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "5ba77f73-7459-0441-3ef4-57524df5ac49",
+    "website": "21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004"
+  },
+  "course_title": "Interactive and Non-Linear Narrative: Theory and Practice",
+  "hide_download": true,
+  "course_description": "This course explores the properties of non-linear, multi-linear, and interactive forms of narratives as they have evolved from print to digital media. Works covered in this course range from the Talmud, classics of non-linear novels, experimental literature, early sound and film experiments to recent multi-linear and interactive films and games. The study of the structural properties of narratives that experiment with digression, multiple points of view, disruptions of time, space, and of storyline is complemented by theoretical texts about authorship/readership, plot/story, properties of digital media and hypertext. Questions that will be addressed in this course include: How can we define 'non-linearity/multi-linearity', 'interactivity', 'narrative'. To what extend are these aspects determined by the text, the reader, the digital format? What kinds of narratives are especially suited for a nonlinear/ interactive format? Are there stories that can only be told in a digital format? What can we learn from early non-digital examples of non-linear and interactive story telling?\n",
+  "department_numbers": [
+    "CMS-W",
+    "21L"
+  ],
+  "extra_course_numbers": "21L.489J,CMS.845J",
+  "primary_course_number": "21W.765J",
+  "course_image_thumbnail": {
+    "content": "2040e5bb-ef43-21a4-3182-1763cf507341",
+    "website": "21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Projects with Examples",
+    "Presentation Assignments"
+  ],
+  "site_uid": "3d90f808-cad3-4cd2-b977-f402a7e50836",
+  "site_short_id": "21w.765j-spring-2004",
+  "site_url_path": "courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004",
+  "title": "Course Metadata"
+}
