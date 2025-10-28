@@ -4,8 +4,6 @@ description: Reading assignment and discussion questions.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/f5931a0d2d91f19588f04e73627153bf_Assignment9.pdf
 file_size: 31918
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

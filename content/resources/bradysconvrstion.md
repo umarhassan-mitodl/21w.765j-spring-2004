@@ -4,8 +4,6 @@ description: Transcript of conversations with a computer language program.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/44b424b13b6f07a1523e99a574a3bfac_bradysconvrstion.pdf
 file_size: 14938
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

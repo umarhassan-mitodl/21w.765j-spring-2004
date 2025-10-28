@@ -4,8 +4,6 @@ description: Final report of a student's project.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/fe8f0982e39a0ee53db781f5588c9dcf_gameconcept.pdf
 file_size: 19544
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

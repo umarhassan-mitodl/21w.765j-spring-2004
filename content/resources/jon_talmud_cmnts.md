@@ -4,8 +4,6 @@ description: Student response paper.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/f44825a4529d1bd3b7f42a90dfa6fcea_jon_talmud_cmnts.pdf
 file_size: 13510
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

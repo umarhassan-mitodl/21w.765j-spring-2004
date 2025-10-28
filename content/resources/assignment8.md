@@ -4,8 +4,6 @@ description: Instructions for completing audio project.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/66f686d923e3fcdb7e6ff7aa18eaab4e_Assignment8.pdf
 file_size: 28563
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

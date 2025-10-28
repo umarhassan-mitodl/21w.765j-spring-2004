@@ -4,8 +4,6 @@ description: Student response paper.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/302283c0f9ca39ce441db13ba6e963d4_isselcommentary.pdf
 file_size: 10259
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -4,8 +4,6 @@ description: Writing assignment.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/ae2f566a4b6a67ddbda6f471a0224d87_Assignment11.pdf
 file_size: 26898
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

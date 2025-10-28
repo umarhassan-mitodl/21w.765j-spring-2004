@@ -4,8 +4,6 @@ description: Student response paper.
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/52d5688162ada0408d57555dc6c6bf6f_meepa_resp_vbush.pdf
 file_size: 9133
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

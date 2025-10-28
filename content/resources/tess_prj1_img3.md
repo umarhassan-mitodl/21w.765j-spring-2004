@@ -5,8 +5,6 @@ description: 'Images associated with a student project. The ZIP file contains: w
 file: /courses/21w-765j-interactive-and-non-linear-narrative-theory-and-practice-spring-2004/3bfe8209f1430830cc8fbb7254c91f86_tess_prj1_img3.zip
 file_size: 2237736
 file_type: application/zip
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
