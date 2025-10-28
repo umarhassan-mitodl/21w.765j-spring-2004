@@ -10,19 +10,19 @@ uid: 5efee89c-b82a-16dd-a1b9-492fa64708d3
 ---
 ## Course Text
 
-Wardrip-Fruin, Noah, and Nick Montfort, eds. [*The New Media Reader*](http://www.newmediareader.com/). Cambridge, Mass.: MIT Press, 2003.
+Wardrip-Fruin, Noah, and Nick Montfort, eds. {{% resource_link "3dec0a9e-6e5a-422b-be4b-5ce42642f0bd" "*The New Media Reader*" %}}. Cambridge, Mass.: MIT Press, 2003.
 
 ## Literary Texts
 
 Lightman, Alan. *Einstein’s Dreams.* New York: Warner Books, 1994, pp. 8-27, 38-42, 61-65, 75-84, 112-116, 123-127, 133-137, 153-157.
 
-Joyce, James. *Ulysses.* Mineola, N.Y.: Dover Publications, 2002 (excerpts). ([Download](http://www.gutenberg.org/etext/4300) a version of the text from Project Gutenberg.)
+Joyce, James. *Ulysses.* Mineola, N.Y.: Dover Publications, 2002 (excerpts). ({{% resource_link "2e6e0050-c98e-45ce-8890-eb9aece5306a" "Download" %}} a version of the text from Project Gutenberg.)
 
 Joyce, James. *Finnegans Wake.* New York: Penguin Books, 1999 (excerpts).
 
 Queneau, Raymond. *Cent Mille Milliard de Poems.* Paris: Kickshaws, 1983.
 
-Dante. "Inferno." In *The Divine Comedy.* Oxford and New York: Oxford University Press, 1993. ([Download](http://www.gutenberg.org/ebooks/8800)  a version of the text from Project Gutenberg.)
+Dante. "Inferno." In *The Divine Comedy.* Oxford and New York: Oxford University Press, 1993. ({{% resource_link "a6a52544-6ca5-4beb-88e7-bce50bd45dd5" "Download" %}}  a version of the text from Project Gutenberg.)
 
 Queneau, Raymond. *Exercises in Style.* 2nd ed. New York: New Directions Publishing Corporation, 1981.
 
@@ -57,7 +57,7 @@ Greco, Diane. *Cyborg: Engineering The Body Electric.* Watertown, Mass.: Eastgat
 
 Strickland, Stephanie. *True North.* Watertown, Mass.: Eastgate Systems, 1997.
 
-[StorySpace 2](http://www.eastgate.com/Storyspace2.html)
+{{% resource_link "f3422d39-1d18-4769-9249-be692f3fa9d7" "StorySpace 2" %}}
 
 *ELIZA*
 
@@ -65,33 +65,33 @@ Strickland, Stephanie. *True North.* Watertown, Mass.: Eastgate Systems, 1997.
 
 ## Films/Videos/Interactive Movies/Projects
 
-Ramis, Harold. [*Groundhog Day*](http://www.imdb.com/title/tt0107048/)*.* 1993.
+Ramis, Harold. {{% resource_link "31a013b8-be11-4d11-9df7-c30c746150f7" "*Groundhog Day*" %}}*.* 1993.
 
-Howitt, Peter. [*Sliding Doors*](http://www.imdb.com/title/tt0120148/)*.* 1998.
+Howitt, Peter. {{% resource_link "ec2dcdc7-f6e3-44f7-bcb4-c73fc5d4c5c6" "*Sliding Doors*" %}}*.* 1998.
 
-Nolan, Christopher. [*Memento*](http://www.imdb.com/title/tt0209144/). 2000.
+Nolan, Christopher. {{% resource_link "123c0170-db47-4eed-87d2-9a0e5f58d152" "*Memento*" %}}. 2000.
 
-Figgis, Mike. [*Time Code*](http://www.imdb.com/title/tt0220100/)*.* 2000.
+Figgis, Mike. {{% resource_link "fdd2f5ca-4d22-4c9d-af02-67fd4150fbda" "*Time Code*" %}}*.* 2000.
 
-Ruttmann, Walter. [*Berlin: Symphony of the City*](http://www.imdb.com/title/tt0017668/)*.* 1927.
+Ruttmann, Walter. {{% resource_link "256807c5-01b3-4d50-a25c-d7f25ba6206d" "*Berlin: Symphony of the City*" %}}*.* 1927.
 
-Vertov, Dziga. [*Man with a Movie Camera*](http://www.imdb.com/title/tt0019760/)*.* 1929. 
+Vertov, Dziga. {{% resource_link "11933ea6-398d-4c41-90d3-edcf77efccc1" "*Man with a Movie Camera*" %}}*.* 1929. 
 
-Greenaway, Peter. [*Prospero's Books*](http://www.imdb.com/title/tt0102722/)*.* 1991.
+Greenaway, Peter. {{% resource_link "b132db7a-8f60-4e03-a180-802149559f8a" "*Prospero's Books*" %}}*.* 1991.
 
 Greenaway, Peter. 
 
-[*\_Dante’s Inferno*](http://www.imdb.com/title/tt0098428/)*.* 1993.
+{{% resource_link "2e60c874-3365-4a89-8955-3564b0fff1d2" "*\_Dante’s Inferno*" %}}*.* 1993.
 
 Recordings of Douglas Engelbart, Ted Nelson, and Tim Berners-Lee.
 
-Furstenberg, Gilberte. [*A la Rencontre de Philippe*](https://mitgsl.mit.edu/research/digital-humanities-and-creative-pedagogies/la-rencontre-de-philippe)*.* 1993.
+Furstenberg, Gilberte. {{% resource_link "4586a66b-2c4e-4207-943f-f91d52d7d93c" "*A la Rencontre de Philippe*" %}}*.* 1993.
 
-Crocker, Ellen, and Kurt Fendt. [*Berliner sehen*](http://berlinersehen.mit.edu/users/sign_in)*.* 1999.
+Crocker, Ellen, and Kurt Fendt. {{% resource_link "174fcf6c-d9c8-4099-9fec-5058b86d7122" "*Berliner sehen*" %}}*.* 1999.
 
-Morgenstern, Douglas. [*No Recuerdo*](https://mitgsl.mit.edu/news/douglas-morgenstern-looks-back-no-recuerdo-and-mitupv-exchange-projects)*.*
+Morgenstern, Douglas. {{% resource_link "8b695664-6e3e-4413-91fa-2ad6eadaf72a" "*No Recuerdo*" %}}*.*
 
-Tykwer, Tom. [*Run Lola Run*](http://www.imdb.com/title/tt0130827/)*.* 1998.
+Tykwer, Tom. {{% resource_link "2be33cb3-6585-4da2-8d68-187087f59829" "*Run Lola Run*" %}}*.* 1998.
 
 ## Audio Works
 
@@ -121,7 +121,7 @@ Nelson, Theodore H. *Literary Machines.* Swarthmore, Pa.: T. H. Nelson, 1981.
 
 Murray, Janet. *Hamlet on the Holodeck: The Future of Narrative in Cyberspace.* New York, Free Press, 1997.
 
-Jenkins, Henry. "[Game Design as Narrative Architecture](http://web.mit.edu/cms/People/henry3/games&narrative.html)" (and other texts). In *First Person: New Media as Story, Performance, and Game*, edited by Noah Wardrip-Fruin and Pat Harrigan. Cambridge, Mass.: MIT Press, 2004.
+Jenkins, Henry. "{{% resource_link "cb42997b-9d84-4efc-8e0c-28a24f28fa30" "Game Design as Narrative Architecture" %}}" (and other texts). In *First Person: New Media as Story, Performance, and Game*, edited by Noah Wardrip-Fruin and Pat Harrigan. Cambridge, Mass.: MIT Press, 2004.
 
 Landow, George. *Hypertext 2.0.* Baltimore: Johns Hopkins University Press, 1997.
 
